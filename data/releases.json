@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
   "featured": [
     "switch-2-zelda-40th",
     "gta-vi-goodtime-state-vice-city-collection",
@@ -3282,6 +3282,43 @@
         {
           "label": "Time Extension",
           "url": "https://www.timeextension.com/news/2026/11/atari-celebrates-55th-anniversary-with-costco-exclusive-gold-gamestation-go"
+        }
+      ]
+    },
+    {
+      "id": "ayaneo-konkr-pocket-advance-ice-blue",
+      "name": "AYANEO KONKR Pocket Advance Ice Blue",
+      "category": "pc",
+      "type": "console",
+      "brand": "AYANEO",
+      "platform": "Emulation handheld",
+      "status": "preorder",
+      "price": "TBA",
+      "releaseDate": null,
+      "releaseWindow": "TBA",
+      "preordersOpened": "2026-11-30",
+      "searchQuery": "AYANEO KONKR Pocket Advance Ice Blue",
+      "image": null,
+      "imageCredit": null,
+      "art": {
+        "type": "handheld",
+        "colors": [
+          "#9fd8f2",
+          "#e8f6fc",
+          "#3a6f94"
+        ]
+      },
+      "notes": [
+        "New Ice Blue colour of the KONKR Pocket Advance, a Game Boy Advance-style handheld.",
+        "It's available to order from the AYANEO Store at a discounted price. I haven't seen the exact price yet."
+      ],
+      "inTheBox": [],
+      "stores": [],
+      "timeline": [],
+      "sources": [
+        {
+          "label": "Time Extension",
+          "url": "https://www.timeextension.com/news/2026/11/ayaneo-reveals-another-new-colour-variant-of-the-konkr-pocket-advance"
         }
       ]
     }
