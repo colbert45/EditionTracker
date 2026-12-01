@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "featured": [
     "switch-2-zelda-40th",
     "gta-vi-goodtime-state-vice-city-collection",
@@ -3319,6 +3319,101 @@
         {
           "label": "Time Extension",
           "url": "https://www.timeextension.com/news/2026/11/ayaneo-reveals-another-new-colour-variant-of-the-konkr-pocket-advance"
+        }
+      ]
+    },
+    {
+      "id": "kirby-joy-con-switch-2",
+      "name": "Kirby Joy-Con for Switch 2",
+      "category": "nintendo",
+      "type": "controller",
+      "brand": "Nintendo",
+      "platform": "Nintendo Switch 2",
+      "status": "announced",
+      "price": "TBA",
+      "releaseDate": null,
+      "releaseWindow": "TBA",
+      "preordersOpened": null,
+      "searchQuery": "Nintendo Switch 2 Kirby Joy-Con",
+      "image": null,
+      "imageCredit": null,
+      "art": {
+        "type": "joycons",
+        "colors": [
+          "#F8A5C2",
+          "#4FC3F7",
+          "#FFD54F"
+        ]
+      },
+      "notes": [
+        "Nintendo revealed these on the same day it confirmed the Kirby and the World Beyond release date.",
+        "I haven't seen a price or a release date for the Joy-Con yet."
+      ],
+      "inTheBox": [
+        "Pair of Kirby-themed Joy-Con"
+      ],
+      "stores": [
+        {
+          "store": "nintendo",
+          "listed": false
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "text": "Nintendo revealed a Kirby-themed pair of Joy-Con for Switch 2. Price and exact date aren't confirmed."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-new-kirby-themed-joy-con-controllers-for-switch-2"
+        },
+        {
+          "label": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-casetify-phone-cases",
+      "name": "Pokémon x Casetify 30th Anniversary Collection",
+      "category": "collect",
+      "type": "accessory",
+      "brand": "Casetify",
+      "platform": "Phone cases and accessories",
+      "status": "out",
+      "price": "TBA",
+      "releaseDate": "2026-12-01",
+      "releaseWindow": null,
+      "preordersOpened": null,
+      "searchQuery": "Pokémon Casetify collection",
+      "image": null,
+      "imageCredit": null,
+      "art": {
+        "type": "phonepad",
+        "colors": [
+          "#F5C518",
+          "#E53935",
+          "#3B4CCA"
+        ]
+      },
+      "notes": [
+        "Part of the Pokémon 30th anniversary collaborations.",
+        "Pixel-art Pokémon cases, charms and other accessories."
+      ],
+      "inTheBox": [],
+      "stores": [],
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "text": "The Pokémon x Casetify collection went on sale. It has pixel-art cases, charms and other accessories."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pokemon-teams-up-with-casetify-on-a-new-line-of-phone-cases-and-accessories"
         }
       ]
     }
