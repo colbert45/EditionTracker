@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "featured": [
     "switch-2-zelda-40th",
     "gta-vi-goodtime-state-vice-city-collection",
@@ -2993,7 +2993,7 @@
       "type": "other",
       "brand": "Nintendo",
       "platform": "Pin set",
-      "status": "out",
+      "status": "restock",
       "price": "TBA",
       "releaseDate": null,
       "releaseWindow": "November 2026",
@@ -3031,6 +3031,19 @@
         {
           "label": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/11/nintendo-celebrates-zeldas-40th-anniversary-with-an-exclusive-pin-set-us"
+        },
+        {
+          "label": "Wario64 on X",
+          "url": "https://x.com/Wario64/status/2128487770943369261"
+        }
+      ],
+      "restocks": [
+        {
+          "date": "2026-12-03",
+          "store": "nintendo",
+          "url": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-the-legend-of-zelda-40th-anniversary-pin-set-129838/",
+          "source": "https://x.com/Wario64/status/2128487770943369261",
+          "reported": true
         }
       ]
     },
